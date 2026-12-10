@@ -5,7 +5,7 @@ draft = true
 
 # Manuel Added
 
-description = "google-site-verification: googlef9ea2e698cd9c955.html"
+description = "Just verify me already."
 
 # image = ""
 
