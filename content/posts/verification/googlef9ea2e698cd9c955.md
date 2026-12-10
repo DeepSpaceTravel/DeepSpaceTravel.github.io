@@ -1,7 +1,7 @@
 +++
 title = 'Googlef9ea2e698cd9c955'
 date = 2026-12-10T22:09:29+01:00
-draft = true
+draft = false
 
 # Manuel Added
 
