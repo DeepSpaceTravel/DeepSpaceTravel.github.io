@@ -5,7 +5,7 @@ draft = true
 
 # Manuel Added
 
-description = ""
+description = "google-site-verification: googlef9ea2e698cd9c955.html"
 
 # image = ""
 
@@ -23,4 +23,4 @@ math = true
     author = "DeepSpaceTravel"
 +++
 
-google-site-verification: googlef9ea2e698cd9c955.html
+# google-site-verification: googlef9ea2e698cd9c955.html
